@@ -36,14 +36,24 @@
           Start your learning journey with our most popular courses.
         </p>
 
-        <div class="course-list">
+        
+        <div id="course-controls" class="lab4-controls" aria-label="Course filters">
+          <label for="course-search">Search courses <input id="course-search" type="search" placeholder="Search by title"></label>
+          <label for="course-category">Category <select id="course-category"><option value="all">All categories</option></select></label>
+          <label for="course-sort">Sort <select id="course-sort"><option value="title">Title A–Z</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Highest rated</option></select></label>
+        </div>
+        <p id="course-status" class="lab4-status" role="status" aria-live="polite">Loading courses…</p>
+        <div id="quick-detail" class="lab4-quick-detail" hidden></div>
+        <div class="course-list" id="course-list">
           <% courses.forEach(function(course) { %>
             <%- include('partials/card', {course: course}) %>
           <% }); %>
         </div>
+        <nav id="course-pagination" class="lab4-pagination" aria-label="Course pages"></nav>
       </section>
     </main>
 
     <%- include('partials/footer', {year: year}) %>
+    <script type="module" src="./src/js/pages/courses.js"></script>
   </body>
 </html>

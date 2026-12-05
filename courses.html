@@ -104,7 +104,15 @@
           Start your learning journey with our most popular courses.
         </p>
 
-        <div class="course-list">
+        
+        <div id="course-controls" class="lab4-controls" aria-label="Course filters">
+          <label for="course-search">Search courses <input id="course-search" type="search" placeholder="Search by title"></label>
+          <label for="course-category">Category <select id="course-category"><option value="all">All categories</option></select></label>
+          <label for="course-sort">Sort <select id="course-sort"><option value="title">Title A–Z</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Highest rated</option></select></label>
+        </div>
+        <p id="course-status" class="lab4-status" role="status" aria-live="polite">Loading courses…</p>
+        <div id="quick-detail" class="lab4-quick-detail" hidden></div>
+        <div class="course-list" id="course-list">
           
             <article class="course-card" itemscope itemtype="https://schema.org/Course"><picture><source type="image/webp" srcset="./assets/python-400.webp 400w, ./assets/python-800.webp 800w" sizes="(max-width: 390px) 100vw, 400px"><source srcset="./assets/python.svg" type="image/svg+xml"><img src="./assets/python.svg" width="400" height="220" alt="Python file icon representing a programming course" loading="lazy" itemprop="image"></picture><h2 itemprop="name">Python Basics</h2><p itemprop="description">Learn Python programming from scratch with practical projects.</p><p>Duration: 8 weeks</p><p>Price: <strong>$49</strong></p><a href="./course-details.html" aria-label="View details for Python Basics">View Course</a></article>
           
@@ -113,9 +121,11 @@
             <article class="course-card" itemscope itemtype="https://schema.org/Course"><picture><source type="image/webp" srcset="./assets/ux-400.webp 400w, ./assets/ux-800.webp 800w" sizes="(max-width: 390px) 100vw, 400px"><source srcset="./assets/ux.svg" type="image/svg+xml"><img src="./assets/ux.svg" width="400" height="220" alt="UI and UX design illustration" loading="lazy" itemprop="image"></picture><h2 itemprop="name">UI/UX Design</h2><p itemprop="description">Learn to create beautiful digital experiences using modern design tools.</p><p>Duration: 10 weeks</p><p>Price: <strong>$59</strong></p><a href="./course-details.html" aria-label="View details for UI/UX Design">View Course</a></article>
           
         </div>
+        <nav id="course-pagination" class="lab4-pagination" aria-label="Course pages"></nav>
       </section>
     </main>
 
     <footer class="site-footer" id="contact"><p id="about">CodeSpace provides practical online IT courses for beginners.</p><p>Contact: <a href="mailto:hello@codespace.example">hello@codespace.example</a> (demonstration address)</p><small>&copy; 2026 CodeSpace. Educational demonstration project.</small></footer>
+    <script type="module" src="./src/js/pages/courses.js"></script>
   </body>
 </html>

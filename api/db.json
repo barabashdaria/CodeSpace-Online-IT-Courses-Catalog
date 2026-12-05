@@ -259,19 +259,120 @@
   "t5_courses": [
     {
       "id": 1,
-      "title": "JS for Beginners",
+      "title": "Python Basics",
       "categoryId": 1,
       "instructorId": 1,
-      "rating": 4.6,
-      "price": 29
+      "price": 49,
+      "rating": 4.8,
+      "duration": "8 weeks",
+      "level": "Beginner",
+      "imageKey": "python",
+      "description": "Learn Python programming from scratch with practical projects.",
+      "likes": 4
     },
     {
       "id": 2,
-      "title": "CSS Mastery",
-      "categoryId": 1,
+      "title": "Web Development",
+      "categoryId": 2,
       "instructorId": 2,
+      "price": 79,
+      "rating": 4.7,
+      "duration": "12 weeks",
+      "level": "Beginner",
+      "imageKey": "web",
+      "description": "Learn HTML, CSS, and JavaScript to build responsive websites.",
+      "likes": 6
+    },
+    {
+      "id": 3,
+      "title": "UI/UX Design",
+      "categoryId": 3,
+      "instructorId": 3,
+      "price": 59,
+      "rating": 4.6,
+      "duration": "10 weeks",
+      "level": "Beginner",
+      "imageKey": "ux",
+      "description": "Learn to create useful and beautiful digital experiences.",
+      "likes": 8
+    },
+    {
+      "id": 4,
+      "title": "Advanced Python",
+      "categoryId": 1,
+      "instructorId": 1,
+      "price": 89,
+      "rating": 4.9,
+      "duration": "10 weeks",
+      "level": "Intermediate",
+      "imageKey": "python",
+      "description": "Explore Python automation, testing and practical data processing.",
+      "likes": 12
+    },
+    {
+      "id": 5,
+      "title": "Frontend Essentials",
+      "categoryId": 2,
+      "instructorId": 2,
+      "price": 69,
+      "rating": 4.5,
+      "duration": "9 weeks",
+      "level": "Intermediate",
+      "imageKey": "web",
+      "description": "Master modern browser APIs, accessibility and component design.",
+      "likes": 12
+    },
+    {
+      "id": 6,
+      "title": "Design Systems",
+      "categoryId": 3,
+      "instructorId": 3,
+      "price": 65,
+      "rating": 4.7,
+      "duration": "7 weeks",
+      "level": "Intermediate",
+      "imageKey": "ux",
+      "description": "Create reusable components and consistent visual languages.",
+      "likes": 14
+    },
+    {
+      "id": 7,
+      "title": "Data Science Basics",
+      "categoryId": 1,
+      "instructorId": 1,
+      "price": 95,
       "rating": 4.8,
-      "price": 19
+      "duration": "11 weeks",
+      "level": "Beginner",
+      "imageKey": "python",
+      "description": "Learn analysis, charts, statistics and data preparation in Python.",
+      "likes": 16
+    },
+    {
+      "id": 8,
+      "title": "Responsive Web Design",
+      "categoryId": 2,
+      "instructorId": 2,
+      "price": 55,
+      "rating": 4.6,
+      "duration": "6 weeks",
+      "level": "Beginner",
+      "imageKey": "web",
+      "description": "Build layouts with CSS Grid, Flexbox and media queries.",
+      "likes": 18
+    },
+    {
+      "id": 9,
+      "title": "UX Research",
+      "categoryId": 3,
+      "instructorId": 3,
+      "price": 75,
+      "rating": 4.9,
+      "duration": "8 weeks",
+      "level": "Intermediate",
+      "imageKey": "ux",
+      "description": "Plan interviews, test prototypes and evaluate usability.",
+      "likes": 20
     }
   ],
   "t5_instructors": [
@@ -282,16 +383,24 @@
     {
       "id": 2,
       "name": "Mary Johnson"
+    },
+    {
+      "id": 3,
+      "name": "Alex Taylor"
     }
   ],
   "t5_categories": [
     {
       "id": 1,
-      "name": "Web Development"
+      "name": "Programming"
     },
     {
       "id": 2,
-      "name": "Data Science"
+      "name": "Web Development"
+    },
+    {
+      "id": 3,
+      "name": "UI/UX Design"
     }
   ],
   "t5_reviews": [
@@ -310,6 +419,13 @@
       "courseId": 1,
       "userId": 1,
       "date": "2025-08-16"
+    },
+    {
+      "courseId": 1,
+      "fullName": "Dasha",
+      "email": "dashabarabash07@gmail.com",
+      "date": "2026-12-05T06:50:22.769Z",
+      "id": 2
     }
   ],
   "t6_articles": [

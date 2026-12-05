@@ -749,5 +749,110 @@ main picture {
     animation: none !important;
   }
 }
+.lab4-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 24px;
+}
+
+.lab4-controls label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.lab4-controls input, .lab4-controls select {
+  min-width: 0;
+  width: 100%;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.lab4-status {
+  min-height: 1.5em;
+  color: #64748b;
+  margin: 10px 0 20px;
+}
+
+.lab4-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 26px 0;
+  flex-wrap: wrap;
+}
+
+.lab4-pagination button, .lab4-like {
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.lab4-pagination button[aria-current=page] {
+  background: #2563eb;
+  color: white;
+}
+
+.lab4-pagination button:disabled, .lab4-like:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.lab4-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lab4-card > img {
+  aspect-ratio: 400/220;
+  object-fit: cover;
+  width: 100%;
+}
+
+.lab4-card > p {
+  margin: 0;
+}
+
+.lab4-card > a {
+  margin-top: auto;
+}
+
+.lab4-preview-link {
+  display: inline-block;
+  color: #2563eb;
+}
+
+.lab4-like {
+  align-self: flex-start;
+  margin: 8px 0 18px 18px;
+}
+
+.lab4-quick-detail {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 767px) {
+  .lab4-controls {
+    grid-template-columns: 1fr;
+  }
+}
 
 /*# sourceMappingURL=main.css.map */

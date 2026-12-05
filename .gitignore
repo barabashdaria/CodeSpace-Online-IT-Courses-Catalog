@@ -1,7 +1,6 @@
-package-lock.json
 node_modules/
-# Dependencies
-node_modules/
-
-# Personal backups
+dist/
 .lab3-backup-*/
+.lab4-backup-*/
+lab4-addons/
+*.zip
