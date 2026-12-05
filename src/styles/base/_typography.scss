@@ -1,6 +1,51 @@
-// _typography.scss
-@use "../abstracts/functions" as *;
 
-h1 { font-size: rem(32); }
-h2 { font-size: rem(24); }
-p  { font-size: rem(16); line-height: 1.6; }
+@use "../abstracts/variables" as v;
+
+body {
+  font-family: v.$u-font-family;
+  font-size: v.$u-font-base;
+  line-height: 1.6;
+  color: v.$u-color-text;
+  background-color: v.$u-color-bg;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+a {
+  color: v.$u-color-accent;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 390px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}

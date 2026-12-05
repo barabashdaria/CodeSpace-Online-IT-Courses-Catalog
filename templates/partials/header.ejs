@@ -1,1 +1,68 @@
-<header class="site-header"><a href="./index.html" class="site-logo" aria-label="CodeSpace — Home">CodeSpace</a><nav aria-label="Main navigation"><ul><li><a href="./index.html"<%= active === 'home' ? ' aria-current="page"' : '' %>>Home</a></li><li><a href="./courses.html"<%= active === 'courses' ? ' aria-current="page"' : '' %>>Courses</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a href="./enrollment.html">Enroll Now</a></li></ul></nav></header>
+
+<header class="site-header">
+  <div class="site-header__container">
+
+    <a
+      href="./index.html"
+      class="site-header__logo"
+      aria-label="CodeSpace — Home"
+    >
+      CodeSpace
+    </a>
+
+    <nav
+      class="site-header__nav"
+      aria-label="Main navigation"
+    >
+      <ul class="site-header__menu">
+        <li class="site-header__item">
+          <a
+            class="site-header__link"
+            href="./index.html"
+            <%= active === 'home' ? 'aria-current="page"' : '' %>
+          >
+            Home
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            class="site-header__link"
+            href="./courses.html"
+            <%= active === 'courses' ? 'aria-current="page"' : '' %>
+          >
+            Courses
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            class="site-header__link"
+            href="./index.html#about"
+          >
+            About
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            class="site-header__link"
+            href="./index.html#contact"
+          >
+            Contact
+          </a>
+        </li>
+
+        <li class="site-header__item">
+          <a
+            class="site-header__button"
+            href="./enrollment.html"
+          >
+            Enroll Now
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+</header>

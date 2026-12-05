@@ -1,0 +1,15 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+main > section[aria-labelledby="enrollment-heading"] { @include m.container; padding-block:52px 80px; display:grid; grid-template-columns:1fr; gap:0 36px;
+  > h1, > p { grid-column:1/-1; }
+  > p { color:v.$u-color-muted; }
+  > form { align-self:start; margin-top:18px; }
+  > aside { align-self:start; margin-top:18px; background:white; border:1px solid v.$u-color-border; border-radius:14px; padding:26px;
+    picture { display:block; border-radius:8px; overflow:hidden; background:#dbeafe; }
+    img { display:block; max-width:100%; height:auto; margin:auto; }
+    > p:first-of-type { font-size:22px; font-weight:700; margin-top:18px; }
+    > p { color:v.$u-color-muted; }
+    strong { color:v.$u-color-text; font-size:23px; }
+  }
+}
+@media (min-width:768px) { main > section[aria-labelledby="enrollment-heading"] { grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); } }

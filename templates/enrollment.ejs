@@ -1,1 +1,158 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="<%= description %>"><title><%= title %> | CodeSpace</title></head><body><a href="#main-content">Skip to main content</a><%- include('partials/header', {active: active}) %><main id="main-content"><section aria-labelledby="enrollment-heading"><h1 id="enrollment-heading">Enroll in Python Basics</h1><p>Fill out the form below to start your learning journey.</p><form action="./enrollment.html" method="get" aria-label="Course enrollment form"><p><label for="full-name">Full Name</label><input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required></p><p><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Enter your email" required></p><p><label for="course">Course</label><select id="course" name="course" required><option value="python-basics" selected>Python Basics</option><option value="web-development">Web Development</option><option value="ui-ux-design">UI/UX Design</option></select></p><button type="submit">Submit Enrollment</button><p><small>Demonstration form: submissions are not stored in Lab 2.</small></p></form><aside aria-labelledby="selected-course-heading"><h2 id="selected-course-heading">Your Course</h2><picture><source type="image/webp" srcset="./assets/python-400.webp 400w, ./assets/python-800.webp 800w" sizes="(max-width: 390px) 100vw, 400px"><source srcset="./assets/python.svg" type="image/svg+xml"><img src="./assets/python.svg" width="400" height="220" alt="Python Basics course icon"></picture><p>Python Basics</p><p>Learn Python programming from scratch with practical projects.</p><p>8 weeks &middot; Beginner</p><p><strong>$49</strong></p></aside></section></main><%- include('partials/footer', {year: year}) %></body></html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+      name="description"
+      content="<%= description %>"
+    >
+
+    <title><%= title %> | CodeSpace</title>
+    <link rel="stylesheet" href="./assets/main.css">
+  </head>
+
+  <body>
+    <a href="#main-content">
+      Skip to main content
+    </a>
+
+    <%- include('partials/header', {active: active}) %>
+
+    <main id="main-content">
+      <section aria-labelledby="enrollment-heading">
+        <h1 id="enrollment-heading">
+          Enroll in Python Basics
+        </h1>
+
+        <p>
+          Fill out the form below to start your learning journey.
+        </p>
+
+        <form
+          action="./enrollment.html"
+          method="get"
+          aria-label="Course enrollment form"
+        >
+          <p>
+            <label for="full-name">
+              Full Name
+            </label>
+
+            <input
+              id="full-name"
+              name="fullName"
+              type="text"
+              autocomplete="name"
+              placeholder="Enter your full name"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="email">
+              Email Address
+            </label>
+
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="Enter your email"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="course">
+              Course
+            </label>
+
+            <select
+              id="course"
+              name="course"
+              required
+            >
+              <option
+                value="python-basics"
+                selected
+              >
+                Python Basics
+              </option>
+
+              <option value="web-development">
+                Web Development
+              </option>
+
+              <option value="ui-ux-design">
+                UI/UX Design
+              </option>
+            </select>
+          </p>
+
+          <button type="submit">
+            Submit Enrollment
+          </button>
+
+          <p>
+            <small>
+              Demonstration form: submissions are not stored in Lab 2.
+            </small>
+          </p>
+        </form>
+
+        <aside aria-labelledby="selected-course-heading">
+          <h2 id="selected-course-heading">
+            Your Course
+          </h2>
+
+          <picture>
+            <source
+              type="image/webp"
+              srcset="
+                ./assets/python-400.webp 400w,
+                ./assets/python-800.webp 800w
+              "
+              sizes="(max-width: 390px) 100vw, 400px"
+            >
+
+            <source
+              srcset="./assets/python.svg"
+              type="image/svg+xml"
+            >
+
+            <img
+              src="./assets/python.svg"
+              width="400"
+              height="220"
+              alt="Python Basics course icon"
+            >
+          </picture>
+
+          <p>Python Basics</p>
+
+          <p>
+            Learn Python programming from scratch with practical projects.
+          </p>
+
+          <p>
+            8 weeks &middot; Beginner
+          </p>
+
+          <p>
+            <strong>$49</strong>
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <%- include('partials/footer', {year: year}) %>
+  </body>
+</html>

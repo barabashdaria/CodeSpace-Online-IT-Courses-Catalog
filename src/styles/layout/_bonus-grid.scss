@@ -1,0 +1,10 @@
+@use "../abstracts/variables" as v;
+// Custom bonus grid mixins: container, row, col, with gutters.
+@mixin container($max:v.$container-width) { width:min(calc(100% - 32px), $max); margin-inline:auto; }
+@mixin row($gutter:v.$gutter) { display:flex; flex-wrap:wrap; margin-inline:calc($gutter / -2); }
+@mixin col($columns:12,$span:1,$gutter:v.$gutter) { flex:0 0 calc(100% * $span / $columns); max-width:calc(100% * $span / $columns); padding-inline:calc($gutter / 2); }
+.l-grid-container { @include container; }
+.l-grid-row { @include row; }
+.l-grid-col-12 { @include col(12,12); }
+@media (min-width:768px) { .l-grid-col-md-6 { @include col(12,6); } }
+@media (min-width:1280px) { .l-grid-col-lg-4 { @include col(12,4); } }

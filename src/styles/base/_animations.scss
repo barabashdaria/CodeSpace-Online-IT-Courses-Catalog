@@ -1,0 +1,6 @@
+@keyframes cs-appear { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+@keyframes cs-fade { from { opacity:0; } to { opacity:1; } }
+@keyframes cs-slide { from { transform:translateX(-16px); opacity:0; } to { transform:translateX(0); opacity:1; } }
+main > section, main > article { animation:cs-appear .55s ease both; }
+main picture { animation:cs-fade .8s ease both; }
+@media (prefers-reduced-motion: reduce) { main > section, main > article, main picture { animation:none !important; } }

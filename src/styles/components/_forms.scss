@@ -1,0 +1,12 @@
+@use "../abstracts/variables" as v;
+form[aria-label="Course enrollment form"] {
+  display:grid; gap:16px; padding:28px; background:v.$u-color-white; border:1px solid v.$u-color-border; border-radius:14px; box-shadow:0 5px 20px rgba(17,24,39,.05);
+  p { margin:0; }
+  label { display:block; margin-bottom:7px; font-weight:600; }
+  input, select { display:block; width:100%; min-height:46px; padding:10px 12px; color:v.$u-color-text; background:white; border:1px solid #cbd5e1; border-radius:8px; }
+  input:focus,select:focus { border-color:v.$u-color-accent; outline:3px solid #bfdbfe; }
+  button[type="submit"] { padding:13px 20px; min-height:46px; color:white; font-weight:700; background:v.$u-color-accent; border:0; border-radius:8px; cursor:pointer; transition:background-color .2s,transform .2s;
+    &:hover { background:#1d4ed8; transform:translateY(-2px); }
+  }
+  small { color:v.$u-color-muted; }
+}

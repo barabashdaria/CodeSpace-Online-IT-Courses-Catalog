@@ -1,0 +1,15 @@
+@use "../abstracts/variables" as v;
+.course-list > * { min-width:0; }
+.course-list article, .course-list > article, .course-card {
+  display:flex; flex-direction:column; overflow:hidden; background:v.$u-color-white;
+  border:1px solid v.$u-color-border; border-radius:14px;
+  box-shadow:0 5px 20px rgba(17,24,39,.06);
+  transition:transform .25s ease, box-shadow .25s ease;
+  &:hover { transform:translateY(-5px); box-shadow:0 15px 32px rgba(17,24,39,.12); }
+  picture, img { max-width:100%; }
+  img { width:100%; height:190px; object-fit:contain; background:#edf4ff; }
+  h2,h3,p,dl,a { margin-left:20px; margin-right:20px; }
+  h2,h3 { margin-top:20px; font-size:22px; }
+  p { color:v.$u-color-muted; }
+  a[href*="course-details"] { display:inline-block; align-self:flex-start; margin-top:auto; margin-bottom:22px; padding:11px 18px; border-radius:8px; background:v.$u-color-accent; color:white; font-weight:600; text-decoration:none; &:hover { background:#1d4ed8; } }
+}

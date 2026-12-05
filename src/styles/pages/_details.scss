@@ -1,0 +1,20 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+main > article[itemscope] { @include m.container; padding-block:52px 80px; display:grid; grid-template-columns:1fr; gap:24px 50px;
+  > header { grid-column:1/-1; }
+  > div { align-self:center;
+    dl { display:grid; grid-template-columns:max-content 1fr; gap:10px 24px; margin:24px 0; }
+    dt { font-weight:700; } dd { margin:0; }
+    > a { display:inline-block; padding:12px 22px; border-radius:8px; background:v.$u-color-accent; color:white; font-weight:600; text-decoration:none; &:hover { background:#1d4ed8; text-decoration:none; } }
+  }
+  figure { margin:0; padding:24px; text-align:center; background:v.$u-color-white; border:1px solid v.$u-color-border; border-radius:14px;
+    img { display:block; width:100%; max-width:400px; margin:auto; }
+    figcaption { color:v.$u-color-muted; margin-top:12px; }
+  }
+  section { grid-column:1/-1; overflow-x:auto; padding-top:12px; }
+  table { width:100%; border-collapse:collapse; background:white; }
+  caption { font-size:14px; text-align:left; padding-bottom:12px; color:v.$u-color-muted; }
+  th,td { border:1px solid v.$u-color-border; padding:14px 18px; text-align:left; }
+  th { background:#dbeafe; }
+}
+@media (min-width:768px) { main > article[itemscope] { grid-template-columns:1fr 1fr; } }

@@ -1,0 +1,10 @@
+@media print {
+  @page { margin:15mm; }
+  body { background:white !important; color:black !important; font-size:11pt; }
+  .site-header__nav, .site-header__button, form button, a[href="#main-content"] { display:none !important; }
+  header, main, footer, section, article { box-shadow:none !important; }
+  .course-list { display:block !important; }
+  .course-list > * { break-inside:avoid; margin-bottom:20px; }
+  a { color:black !important; text-decoration:underline; }
+  img { max-width:90% !important; }
+}

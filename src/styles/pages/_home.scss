@@ -1,23 +1,71 @@
-// _home.scss
-@use "../abstracts/mixins" as *;
 
-.home {
-  @include container();
-  padding-block: 24px;
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
 
-  &__title { margin-bottom: 16px; }
-  &__grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-    @include respond(md) { grid-template-columns: repeat(2, 1fr); }
-    @include respond(lg) { grid-template-columns: repeat(3, 1fr); }
-  }
+// Home page — hero section
+
+#main-content {
+  min-height: 60vh;
 }
 
-.card {
-  padding: 16px;
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 8px;
-  background: rgba(255,255,255,.02);
+#hero-heading {
+  max-width: 650px;
+}
+
+main > section[aria-labelledby="hero-heading"] {
+  @include m.container;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 32px;
+  padding-block: 64px;
+
+  > div {
+    p {
+      max-width: 520px;
+      color: v.$u-color-muted;
+      font-size: 18px;
+    }
+
+    a {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 8px;
+      background-color: v.$u-color-accent;
+      color: v.$u-color-white;
+      font-weight: 600;
+      transition: background-color 0.25s ease,
+                  transform 0.25s ease;
+
+      &:hover {
+        background-color: #1d4ed8;
+        transform: translateY(-2px);
+        text-decoration: none;
+      }
+    }
+  }
+
+  picture {
+    display: block;
+    text-align: center;
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 500px;
+      margin-inline: auto;
+    }
+  }
+
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    padding-block: 96px;
+  }
+
+  @media (min-width: 1280px) {
+    gap: 80px;
+    padding-block: 120px;
+  }
 }

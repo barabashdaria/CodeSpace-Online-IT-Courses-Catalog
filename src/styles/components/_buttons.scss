@@ -1,0 +1,5 @@
+@use "../abstracts/variables" as v;
+%btn { display: inline-flex; justify-content:center; align-items:center; min-height:44px; padding:12px 22px; border:0; border-radius:8px; font-weight:600; cursor:pointer; text-align:center; text-decoration:none; transition:background-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+.button { @extend %btn; background:v.$u-color-accent; color:v.$u-color-white; &:hover { background:#1d4ed8; transform:translateY(-2px); text-decoration:none; } }
+:focus-visible { outline:3px solid #10b981; outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; } }

@@ -1,2 +1,7 @@
 package-lock.json
 node_modules/
+# Dependencies
+node_modules/
+
+# Personal backups
+.lab3-backup-*/

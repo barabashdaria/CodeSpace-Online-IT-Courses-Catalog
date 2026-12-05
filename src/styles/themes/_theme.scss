@@ -1,0 +1,2 @@
+@use "../abstracts/variables" as v;
+:root { color-scheme:light; --color-primary: #{v.$u-color-accent}; --color-bg: #{v.$u-color-bg}; --color-text: #{v.$u-color-text}; }

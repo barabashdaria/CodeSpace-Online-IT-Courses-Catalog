@@ -1,0 +1,753 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+img,
+picture,
+svg {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #111827;
+  background-color: #f8fafc;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 390px) {
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+.site-header__container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 16px;
+}
+.site-header__logo {
+  color: #2563eb;
+  font-size: 26px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.site-header__logo:hover {
+  text-decoration: none;
+}
+.site-header__nav {
+  display: flex;
+  align-items: center;
+}
+.site-header__menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.site-header__link {
+  color: #111827;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.site-header__link:hover, .site-header__link[aria-current=page] {
+  color: #2563eb;
+  text-decoration: none;
+}
+.site-header__button {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+.site-header__button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+@media (max-width: 767px) {
+  .site-header__container {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .site-header__menu {
+    justify-content: center;
+    gap: 12px 18px;
+  }
+  .site-header__link {
+    font-size: 14px;
+  }
+  .site-header__button {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+}
+
+.u-footer {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 40px;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button {
+  background: #2563eb;
+  color: #ffffff;
+}
+.button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid #10b981;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.course-list > * {
+  min-width: 0;
+}
+
+.course-list article, .course-list > article, .course-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(17, 24, 39, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.course-list article:hover, .course-list > article:hover, .course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 32px rgba(17, 24, 39, 0.12);
+}
+.course-list article picture, .course-list article img, .course-list > article picture, .course-list > article img, .course-card picture, .course-card img {
+  max-width: 100%;
+}
+.course-list article img, .course-list > article img, .course-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #edf4ff;
+}
+.course-list article h2, .course-list article h3, .course-list article p, .course-list article dl, .course-list article a, .course-list > article h2, .course-list > article h3, .course-list > article p, .course-list > article dl, .course-list > article a, .course-card h2, .course-card h3, .course-card p, .course-card dl, .course-card a {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.course-list article h2, .course-list article h3, .course-list > article h2, .course-list > article h3, .course-card h2, .course-card h3 {
+  margin-top: 20px;
+  font-size: 22px;
+}
+.course-list article p, .course-list > article p, .course-card p {
+  color: #64748b;
+}
+.course-list article a[href*=course-details], .course-list > article a[href*=course-details], .course-card a[href*=course-details] {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  margin-bottom: 22px;
+  padding: 11px 18px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+.course-list article a[href*=course-details]:hover, .course-list > article a[href*=course-details]:hover, .course-card a[href*=course-details]:hover {
+  background: #1d4ed8;
+}
+
+form[aria-label="Course enrollment form"] {
+  display: grid;
+  gap: 16px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(17, 24, 39, 0.05);
+}
+form[aria-label="Course enrollment form"] p {
+  margin: 0;
+}
+form[aria-label="Course enrollment form"] label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+form[aria-label="Course enrollment form"] input, form[aria-label="Course enrollment form"] select {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  color: #111827;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+form[aria-label="Course enrollment form"] input:focus, form[aria-label="Course enrollment form"] select:focus {
+  border-color: #2563eb;
+  outline: 3px solid #bfdbfe;
+}
+form[aria-label="Course enrollment form"] button[type=submit] {
+  padding: 13px 20px;
+  min-height: 46px;
+  color: white;
+  font-weight: 700;
+  background: #2563eb;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+form[aria-label="Course enrollment form"] button[type=submit]:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+form[aria-label="Course enrollment form"] small {
+  color: #64748b;
+}
+
+#main-content {
+  min-height: 60vh;
+}
+
+#hero-heading {
+  max-width: 650px;
+}
+
+main > section[aria-labelledby=hero-heading] {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 32px;
+  padding-block: 64px;
+}
+main > section[aria-labelledby=hero-heading] > div p {
+  max-width: 520px;
+  color: #64748b;
+  font-size: 18px;
+}
+main > section[aria-labelledby=hero-heading] > div a {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+main > section[aria-labelledby=hero-heading] > div a:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+main > section[aria-labelledby=hero-heading] picture {
+  display: block;
+  text-align: center;
+}
+main > section[aria-labelledby=hero-heading] picture img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin-inline: auto;
+}
+@media (min-width: 768px) {
+  main > section[aria-labelledby=hero-heading] {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    padding-block: 96px;
+  }
+}
+@media (min-width: 1280px) {
+  main > section[aria-labelledby=hero-heading] {
+    gap: 80px;
+    padding-block: 120px;
+  }
+}
+
+main > section[aria-labelledby=courses-heading] {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  padding-block: 54px 80px;
+}
+main > section[aria-labelledby=courses-heading] > p {
+  margin-bottom: 32px;
+  color: #64748b;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .course-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1280px) {
+  .course-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+main > article[itemscope] {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  padding-block: 52px 80px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px 50px;
+}
+main > article[itemscope] > header {
+  grid-column: 1/-1;
+}
+main > article[itemscope] > div {
+  align-self: center;
+}
+main > article[itemscope] > div dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 24px;
+  margin: 24px 0;
+}
+main > article[itemscope] > div dt {
+  font-weight: 700;
+}
+main > article[itemscope] > div dd {
+  margin: 0;
+}
+main > article[itemscope] > div > a {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+main > article[itemscope] > div > a:hover {
+  background: #1d4ed8;
+  text-decoration: none;
+}
+main > article[itemscope] figure {
+  margin: 0;
+  padding: 24px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+main > article[itemscope] figure img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+}
+main > article[itemscope] figure figcaption {
+  color: #64748b;
+  margin-top: 12px;
+}
+main > article[itemscope] section {
+  grid-column: 1/-1;
+  overflow-x: auto;
+  padding-top: 12px;
+}
+main > article[itemscope] table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+main > article[itemscope] caption {
+  font-size: 14px;
+  text-align: left;
+  padding-bottom: 12px;
+  color: #64748b;
+}
+main > article[itemscope] th, main > article[itemscope] td {
+  border: 1px solid #e2e8f0;
+  padding: 14px 18px;
+  text-align: left;
+}
+main > article[itemscope] th {
+  background: #dbeafe;
+}
+
+@media (min-width: 768px) {
+  main > article[itemscope] {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+main > section[aria-labelledby=enrollment-heading] {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  padding-block: 52px 80px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 36px;
+}
+main > section[aria-labelledby=enrollment-heading] > h1, main > section[aria-labelledby=enrollment-heading] > p {
+  grid-column: 1/-1;
+}
+main > section[aria-labelledby=enrollment-heading] > p {
+  color: #64748b;
+}
+main > section[aria-labelledby=enrollment-heading] > form {
+  align-self: start;
+  margin-top: 18px;
+}
+main > section[aria-labelledby=enrollment-heading] > aside {
+  align-self: start;
+  margin-top: 18px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 26px;
+}
+main > section[aria-labelledby=enrollment-heading] > aside picture {
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #dbeafe;
+}
+main > section[aria-labelledby=enrollment-heading] > aside img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+}
+main > section[aria-labelledby=enrollment-heading] > aside > p:first-of-type {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 18px;
+}
+main > section[aria-labelledby=enrollment-heading] > aside > p {
+  color: #64748b;
+}
+main > section[aria-labelledby=enrollment-heading] > aside strong {
+  color: #111827;
+  font-size: 23px;
+}
+
+@media (min-width: 768px) {
+  main > section[aria-labelledby=enrollment-heading] {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+}
+:root {
+  color-scheme: light;
+  --color-primary: #2563eb;
+  --color-bg: #f8fafc;
+  --color-text: #111827;
+}
+
+.l-grid-container {
+  width: min(100% - 32px, 1200px);
+  margin-inline: auto;
+}
+
+.l-grid-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-inline: -12px;
+}
+
+.l-grid-col-12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding-inline: 12px;
+}
+
+@media (min-width: 768px) {
+  .l-grid-col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding-inline: 12px;
+  }
+}
+@media (min-width: 1280px) {
+  .l-grid-col-lg-4 {
+    flex: 0 0 33.3333333333%;
+    max-width: 33.3333333333%;
+    padding-inline: 12px;
+  }
+}
+body > a[href="#main-content"] {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  padding: 10px 14px;
+  background: white;
+  color: #2563eb;
+}
+
+body > a[href="#main-content"]:focus {
+  left: 8px;
+}
+
+body > footer {
+  padding: 28px max(16px, (100vw - 1200px) / 2);
+  background: white;
+  border-top: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.about-section {
+  padding: 42px 16px;
+  background: #eaf2ff;
+}
+
+.about-section__inner {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about-section h2 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 767px) {
+  .site-header__container {
+    padding-inline: 16px;
+  }
+}
+.u-text-center {
+  text-align: center !important;
+}
+
+.u-text-muted {
+  color: #64748b !important;
+}
+
+.u-mt-0 {
+  margin-top: 0 !important;
+}
+
+.u-mt-2 {
+  margin-top: 8px !important;
+}
+
+.u-mt-4 {
+  margin-top: 16px !important;
+}
+
+.u-mt-6 {
+  margin-top: 24px !important;
+}
+
+.u-p-4 {
+  padding: 16px !important;
+}
+
+.u-hidden {
+  display: none !important;
+}
+
+.u-only-mobile {
+  display: block;
+}
+
+.u-only-desktop {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .u-only-mobile {
+    display: none !important;
+  }
+  .u-only-desktop {
+    display: block;
+  }
+}
+@media print {
+  @page {
+    margin: 15mm;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11pt;
+  }
+  .site-header__nav, .site-header__button, form button, a[href="#main-content"] {
+    display: none !important;
+  }
+  header, main, footer, section, article {
+    box-shadow: none !important;
+  }
+  .course-list {
+    display: block !important;
+  }
+  .course-list > * {
+    break-inside: avoid;
+    margin-bottom: 20px;
+  }
+  a {
+    color: black !important;
+    text-decoration: underline;
+  }
+  img {
+    max-width: 90% !important;
+  }
+}
+@keyframes cs-appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes cs-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes cs-slide {
+  from {
+    transform: translateX(-16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+main > section, main > article {
+  animation: cs-appear 0.55s ease both;
+}
+
+main picture {
+  animation: cs-fade 0.8s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main > section, main > article, main picture {
+    animation: none !important;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */

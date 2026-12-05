@@ -1,0 +1,9 @@
+@use "../abstracts/variables" as v;
+// Shared finishing touches (all pages).
+body > a[href="#main-content"] { position:absolute; left:-9999px; top:8px; z-index:100; padding:10px 14px; background:white; color:v.$u-color-accent; }
+body > a[href="#main-content"]:focus { left:8px; }
+body > footer { padding:28px max(16px,calc((100vw - 1200px) / 2)); background:white; border-top:1px solid v.$u-color-border; font-size:14px; color:v.$u-color-muted; }
+.about-section { padding:42px 16px; background:#eaf2ff; }
+.about-section__inner { max-width:1200px; margin:auto; }
+.about-section h2 { margin-bottom:10px; }
+@media (max-width:767px) { .site-header__container { padding-inline:16px; } }

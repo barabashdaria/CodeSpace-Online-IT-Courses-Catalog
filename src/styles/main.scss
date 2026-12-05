@@ -1,10 +1,29 @@
-// Main SCSS entry
-@use "abstracts/variables";
-@use "abstracts/functions";
-@use "abstracts/mixins";
-@use "base/reset";
-@use "base/typography";
-@use "layout/grid";
-@use "layout/header";
-@use "layout/footer";
-@use "pages/home";
+  @use "abstracts/variables";
+  @use "abstracts/functions";
+  @use "abstracts/mixins";
+
+  @use "base/reset";
+  @use "base/typography";
+
+  @use "layout/grid";
+  @use "layout/header";
+  @use "layout/footer";
+
+  @use "components/buttons";
+  @use "components/cards";
+  @use "components/forms";
+
+  @use "pages/home";
+  @use "pages/courses";
+  @use "pages/details";
+  @use "pages/enrollment";
+
+  @use "themes/theme";
+
+  @use "vendors/normalize";
+
+@use "layout/bonus-grid";
+@use "layout/site-polish";
+@use "base/utilities";
+@use "base/print";
+@use "base/animations";

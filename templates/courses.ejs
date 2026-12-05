@@ -1,1 +1,49 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="<%= description %>"><title><%= title %> | CodeSpace</title></head><body><a href="#main-content">Skip to main content</a><%- include('partials/header', {active: active}) %><main id="main-content"><section aria-labelledby="courses-heading"><h1 id="courses-heading">Popular Courses</h1><p>Start your learning journey with our most popular courses.</p><div class="course-list"><% courses.forEach(function(course) { %><%- include('partials/card', {course: course}) %><% }); %></div></section></main><%- include('partials/footer', {year: year}) %></body></html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+      name="description"
+      content="<%= description %>"
+    >
+
+    <title><%= title %> | CodeSpace</title>
+
+    <link rel="stylesheet" href="./assets/main.css">
+  </head>
+
+  <body>
+    <a href="#main-content">
+      Skip to main content
+    </a>
+
+    <%- include('partials/header', {active: active}) %>
+
+    <main id="main-content">
+      <section aria-labelledby="courses-heading">
+        <h1 id="courses-heading">
+          Popular Courses
+        </h1>
+
+        <p>
+          Start your learning journey with our most popular courses.
+        </p>
+
+        <div class="course-list">
+          <% courses.forEach(function(course) { %>
+            <%- include('partials/card', {course: course}) %>
+          <% }); %>
+        </div>
+      </section>
+    </main>
+
+    <%- include('partials/footer', {year: year}) %>
+  </body>
+</html>
